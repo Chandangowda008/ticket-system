@@ -193,20 +193,6 @@ support-ticket-system/
 └── README.md
 ```
 
-## Troubleshooting
-
-### Port Already in Use
-
-If ports 3000, 5432, or 8000 are already in use:
-
-1. Find the process using the port:
-   ```bash
-   # On Windows (PowerShell)
-   netstat -ano | findstr :8000
-   ```
-
-2. Kill the process or change the port in `docker-compose.yml`
-
 ### Ollama Connection Error
 
 If you see "Ollama API connection error" in logs:
@@ -255,18 +241,6 @@ cd frontend
 npm install
 npm start
 ```
-
-## Production Deployment
-
-For production deployment:
-
-1. Update `DEBUG=False` in backend settings
-2. Set strong `SECRET_KEY` in Django settings
-3. Use environment variables for sensitive data
-4. Configure CORS appropriately
-5. Use production WSGI server (gunicorn is included)
-6. Set up HTTPS/SSL
-
 ## API Response Examples
 
 ### Get Tickets
@@ -313,25 +287,4 @@ For production deployment:
 }
 ```
 
-## License
-
-This project is provided as-is for educational and development purposes.
-
-## Support
-
-For issues or questions, please check the logs:
-
-```bash
-# Backend logs
-docker-compose logs backend
-
-# Frontend logs
-docker-compose logs frontend
-
-# Database logs
-docker-compose logs db
-```
-
----
-
-**Happy ticketing!** 🎫
+**Happy ticketing!** 
