@@ -1,0 +1,5 @@
+/* Ticket Form Specific Styles */
+.ticket-form {
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,3 @@
+-- This file is for reference. Django migrations will create the tables.
+-- Sample data will be inserted after migrations run.
+-- See: support_backend/tickets/migrations/0001_initial.py
